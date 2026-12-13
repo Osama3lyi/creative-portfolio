@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#15181d"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="none" stroke="#d8b45a" stroke-opacity="0.45"/>
+  <circle cx="1030" cy="90" r="190" fill="#c04a30" opacity="0.22"/>
+  <circle cx="120" cy="560" r="170" fill="#d8b45a" opacity="0.14"/>
+  <text x="96" y="150" font-family="monospace" font-size="26" letter-spacing="6" fill="#d8b45a">OSAMA ALI · EGYPT · EN / AR</text>
+  <text x="96" y="265" font-family="Georgia, serif" font-size="82" fill="#f3ead6">Strategy first.</text>
+  <text x="96" y="360" font-family="Georgia, serif" font-style="italic" font-size="82" fill="#d8b45a">Then the line that carries it.</text>
+  <text x="96" y="455" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#b9b2a0">Creative Strategist &amp; Creative Copywriter</text>
+  <text x="96" y="515" font-family="monospace" font-size="25" letter-spacing="3" fill="#c04a30">AVAILABLE FOR FULL-TIME · FREELANCE · REMOTE</text>
+</svg>
