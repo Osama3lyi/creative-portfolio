@@ -136,7 +136,8 @@ header{position:sticky;top:0;z-index:100;background:rgba(21,24,29,.92);backdrop-
 .cv-jawda .cv-tag,.cv-jawda .cv-foot{color:#c9c9c2}
 .cv-jawda .cv-price{font-family:"Fraunces",serif;font-size:clamp(3.4rem,7vw,5.4rem);line-height:1;position:relative;z-index:2}
 .cv-jawda .cv-price small{font-size:.32em;letter-spacing:.2em;font-family:"IBM Plex Mono",monospace;vertical-align:super}
-.cv-jawda::after{content:"";position:absolute;inset:auto -40px -70px auto;width:190px;height:300px;border:2px solid rgba(245,245,242,.5);border-radius:26px 26px 40px 40px;transform:rotate(14deg);background:repeating-linear-gradient(115deg,transparent 0 14px,rgba(245,245,242,.14) 14px 15px)}
+.cv-jawda .cv-tag,.cv-jawda .cv-foot{position:relative;z-index:2}
+.cv-jawda::after{content:"";position:absolute;inset:auto -70px -90px auto;width:190px;height:300px;border:2px solid rgba(245,245,242,.35);border-radius:26px 26px 40px 40px;transform:rotate(14deg);background:repeating-linear-gradient(115deg,transparent 0 14px,rgba(245,245,242,.10) 14px 15px)}
 .case-body{padding:2rem}
 .case-kicker{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brick-deep);margin-bottom:.6rem}
 .case-body h3{font-size:clamp(1.55rem,2.8vw,2.1rem);margin-bottom:.5rem}
@@ -247,12 +248,18 @@ footer a:hover{color:var(--gold)}
   .proof-strip{grid-template-columns:repeat(2,1fr)}
   .proof{border-left:none;padding-left:0}
 }
+@media (max-width:860px){
+  .nav{flex-wrap:wrap;padding:.55rem 0 .35rem;row-gap:.15rem}
+  .nav nav{order:3;width:100%}
+  .nav-links{overflow-x:auto;scrollbar-width:none;padding-bottom:.35rem}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links li{flex:none}
+}
 @media (max-width:680px){
   body{font-size:16px}
   .section{padding:3.6rem 0}
   .brand small{display:none}
-  .nav-links li:nth-child(-n+4){display:none}
-  .nav-links a{padding:.65rem .4rem}
+  .nav-links a{padding:.65rem .55rem}
   .hero{padding:3rem 0 3.2rem}
   .hero-ctas .btn{flex:1 1 100%}
   .grid,.bilingual,.craft,.services,.process{grid-template-columns:1fr}
